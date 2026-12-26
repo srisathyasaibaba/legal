@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ========= CENTRAL CONFIGURATION ========= -->
+  <meta name="app-name" content="Ganesha" />
+  <meta name="company-name" content="Avap One" />
+  <meta name="developer-name" content="Developers of Ganesha" />
+  <meta name="contact-email" content="srisathyasairam@gmail.com" />
+  <meta name="effective-date" content="01 January 2027." />
+  <meta name="copyr-date" content="2027" />
+  <!-- ========================================= -->
+
+  <title>Ganesha – Terms of Use &amp; Privacy Policy</title>
+
+  <style>
+    :root {
+      --bg: #071025;
+      --card: rgba(255, 255, 255, 0.04);
+      --muted: #b9c6db;
+      --accent-a: #00f5ff;
+      --accent-b: #ff00c8;
+      --glass: rgba(255, 255, 255, 0.03);
+      --radius: 16px;
+      --maxw: 1100px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Segoe UI Mono", "Helvetica Neue", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    html, body { min-height: 100%; }
+
+    body {
+      margin: 0;
+      padding: 40px;
+      background: var(--bg);
+      color: #e6f0ff;
+      font-family: var(--sans);
+      line-height: 1.55;
+      display: flex;
+      justify-content: center;
+    }
+
+    .wrap { max-width: var(--maxw); width: 100%; }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      padding: 28px;
+      border-radius: 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    }
+
+    .title {
+      font-size: 1.6rem;
+      background: linear-gradient(90deg, var(--accent-a), var(--accent-b));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+
+    nav.toc {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    nav.toc a {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+
+    nav.toc a:hover { color: #ffffff; background: rgba(255,255,255,0.05); }
+    h2 { color: #f7fbff; }
+    h3 { color: #eaf3ff; }
+    h4 { color: #eaf3ff; }
+    p, ul { color: #dbe9ff; }
+    li { margin: 5px 0; }
+
+    .section-note {
+      background: rgba(255,255,255,0.02);
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+
+    a.inline { color: var(--accent-a); }
+
+    footer {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 14px;
+    }
+
+    @media (max-width:720px) {
+      body { padding: 18px; }
+      .title { font-size: 1.3rem; }
+      .card { padding: 18px; }
+    }
+  </style>
+
+  <!-- ========= META BINDING SCRIPT ========= -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const m = n => document.querySelector(`meta[name="${n}"]`)?.content || "";
+
+      const cfg = {
+        app: m("app-name"),
+        company: m("company-name"),
+        developer: m("developer-name"),
+        email: m("contact-email"),
+        edate: m("effective-date"),
+        cdate: m("copyr-date")
+      };
+
+      document.title = `${cfg.app} – Terms of Use & Privacy Policy`;
+
+      document.querySelectorAll("[data-app]").forEach(e => e.textContent = cfg.app);
+      document.querySelectorAll("[data-company]").forEach(e => e.textContent = cfg.company);
+      document.querySelectorAll("[data-developer]").forEach(e => e.textContent = cfg.developer);
+      document.querySelectorAll("[data-edate]").forEach(e => e.textContent = cfg.edate);
+      document.querySelectorAll("[data-cdate]").forEach(e => e.textContent = cfg.cdate);
+      document.querySelectorAll("[data-email]").forEach(e => {
+        e.textContent = cfg.email;
+        e.href = `mailto:${cfg.email}`;
+      });
+    });
+  </script>
+</head>
+
+<body>
+<div class="wrap">
+
+  <div class="hero card">
+    <h1 class="title">Terms of Use and Privacy Policy</h1>
+  </div>
+
+  <div style="text-align:right">
+    Effective date: <strong data-edate></strong>
+  </div>
+  <div style="text-align:right">
+    Contact: <a class="inline" data-email></a>
+  </div>
+
+  <div class="card">
+    <nav class="toc" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#terms">Terms of Use</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#gdpr">Your Rights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ===================== OVERVIEW ===================== -->
+    <section id="overview">
+      <h2>Overview</h2>
+
+      <p><strong data-app></strong> is an astrology-based application that provides astrological information,
+        calculations, interpretations, forecasts, and predictions using traditional astrology algorithms and
+        astronomical data, including Swiss Ephemeris data. This document explains the rules for using the app,
+        the information it processes, how that information is used and stored, and the choices and rights available
+        to you.</p>
+
+      <ul>
+        <li>✔️ You may use the Service subject to these Terms of Use and any applicable in-app conditions.</li>
+        <li>🔒 Birth details and other app data are stored on your device or, when you choose and authorize it, in your personal cloud storage such as Google Drive.</li>
+        <li>⚙️ Information needed to generate astrological calculations is transmitted to the external API server used by Ganesha for processing. The submitted birth details are processed to generate the requested results and are not stored on that API server.</li>
+        <li>📜 We do not sell your personal information. Google Sign-In, Google Drive, API processing, and app-store billing are described in this Policy.</li>
+        <li>💡 Astrological content is interpretive and informational. It is not a guarantee of future events or a substitute for professional advice.</li>
+        <li>✉️ You can contact us at <a class="inline" data-email></a> with questions or privacy requests.</li>
+      </ul>
+
+      <div class="section-note">
+        <strong>Summary:</strong> This page explains how to use Ganesha responsibly and how the app handles information
+        such as your birth details, Google account information, and subscription status.
+      </div>
+    </section>
+
+    <!-- ===================== TERMS OF USE ===================== -->
+    <section id="terms">
+      <h2>Terms of Use</h2>
+
+      <h3>1. Acceptance of Terms</h3>
+      <p>By downloading, accessing, or using <strong data-app></strong> (the "Service"), you agree to these Terms of Use
+        and the Privacy Policy set out below. If you do not agree with these Terms, you must not access or use the Service.</p>
+
+      <h3>2. Definitions</h3>
+      <ul>
+        <li><strong data-app></strong> or the <strong>Service</strong>: The application, including its mobile app,
+          related websites, APIs, features, calculations, and content.</li>
+        <li><strong>We/Us/Our</strong>: <strong data-company></strong>, and the developers and operators acting on its behalf.</li>
+        <li><strong>User/You</strong>: Any person who accesses or uses the Service.</li>
+        <li><strong>Content</strong>: Text, charts, calculations, interpretations, images, graphics, notifications,
+          and other materials made available through the Service.</li>
+        <li><strong>User Information</strong>: Information you provide or authorize the Service to access, including
+          birth details, location information, profile details, and Google account information.</li>
+        <li><strong>Third-Party Services</strong>: External services or platforms used with the Service, including
+          Google Sign-In, Google APIs, Google Drive, API infrastructure, and app-store billing services.</li>
+      </ul>
+
+      <h3>3. Eligibility</h3>
+      <p>You must be at least <strong>18 years old</strong>, or have reached the age of legal majority in your place of
+        residence if that age is higher, to use the Service. Any higher minimum age or age restriction imposed by
+        applicable local law or the relevant app marketplace will also apply. The Service is not intended for, and
+        must not be used by, persons below the applicable minimum age. By using the Service, you confirm that you meet
+        this requirement.</p>
+
+      <h3>4. Accounts and Google Sign-In</h3>
+      <p>Certain features, including personal cloud storage, may require you to sign in using your Google account and
+        authorize access to Google services. You are responsible for maintaining the security of your Google account
+        and device and for activity carried out through your account. Google manages your Google account password and
+        authentication. Ganesha does not ask you to share your Google password with us. You must notify us at
+        <a class="inline" data-email></a> if you believe your account or access has been used without authorization.</p>
+
+      <h3>5. License to Use</h3>
+      <p>Subject to your compliance with these Terms, we grant you a limited, personal, non-exclusive,
+        non-transferable, revocable license to install and use the Service for your lawful, personal, non-commercial
+        purposes. This license does not transfer ownership of the Service or its intellectual property to you.
+        Separate terms may apply to paid features or third-party components.</p>
+
+      <h3>6. User Information and Content</h3>
+      <p>You retain any rights you may have in the personal information and content you provide. You authorize us to
+        process that information only as reasonably necessary to provide, maintain, secure, and support the features
+        you choose to use, including generating astrological calculations and saving or retrieving information from
+        storage locations you authorize. This limited permission does not give us the right to publish your personal
+        information or use it for unrelated advertising. Where you choose Google Drive storage, the files are stored
+        in your personal Google account and are subject to Google's terms and privacy practices.</p>
+
+      <h3>7. Data Loss Disclaimer</h3>
+      <p>We are not responsible for loss of information caused by device failure, operating-system updates, accidental
+        deletion, loss of access to your Google account, Google Drive availability, network failure, application
+        errors, or actions taken by you. You are responsible for maintaining any backup that you consider necessary.
+        Cloud storage availability and recovery are also subject to the relevant provider's terms and services.</p>
+
+      <h3>8. Prohibited Conduct</h3>
+      <p>You agree not to do any of the following:</p>
+      <ul>
+        <li>Violate applicable laws, infringe intellectual property rights, or invade another person's privacy.</li>
+        <li>Use the Service to transmit spam, malware, unlawful material, or harmful content.</li>
+        <li>Attempt to reverse engineer, decompile, interfere with, tamper with, or exploit the Service except where such restriction is prohibited by law.</li>
+        <li>Access another person's account, Google Drive, or information without authorization.</li>
+        <li>Misuse the Service, its API, or its infrastructure, including by attempting unauthorized access or disrupting its operation.</li>
+        <li>Use predictions or content to harass, threaten, discriminate against, or cause harm to another person.</li>
+      </ul>
+
+      <h3>9. Payments and Subscriptions</h3>
+      <p>The Service may offer paid features, in-app purchases, or subscriptions. Prices, billing periods, trial terms,
+        renewal conditions, and applicable taxes will be shown by the relevant app marketplace or payment provider at
+        the time of purchase. Subscriptions may renew automatically unless cancelled in accordance with the
+        marketplace's or provider's instructions before the renewal date. Purchases, cancellations, and refund
+        requests are governed by the applicable app marketplace or payment provider's terms and policies. We do not
+        control the payment provider's billing systems or refund decisions.</p>
+
+      <h3>10. Termination</h3>
+      <p>We may suspend or terminate access to all or part of the Service if you violate these Terms, misuse the
+        Service, create a security or legal risk, or where reasonably required for operational or business reasons.
+        Where reasonably practicable, we will provide notice. Upon termination, your license to use the Service ends.
+        Termination does not automatically delete information already saved on your device or in your personal Google
+        Drive; you remain responsible for managing or deleting those copies.</p>
+
+      <h3>11. Intellectual Property</h3>
+      <p>All rights in the Service, including its software, design, branding, original text, layouts, and other
+        proprietary materials, are owned by or licensed to <strong data-company></strong>, except for User Information
+        and third-party materials. You may not copy, modify, distribute, sell, or create derivative works from our
+        proprietary materials without prior written permission, except where permitted by applicable law.</p>
+
+      <h3>12. Disclaimers</h3>
+      <p>The Service is provided on an <strong>“AS IS”</strong> and <strong>“AS AVAILABLE”</strong> basis. To the
+        maximum extent permitted by applicable law, we disclaim warranties, whether express or implied, including
+        implied warranties of merchantability, fitness for a particular purpose, accuracy, availability, and
+        non-infringement. We do not guarantee that the Service will be uninterrupted, secure, error-free, or compatible
+        with every device or operating-system version. You use the Service at your own discretion and risk.</p>
+
+      <h4>Astrology and Predictions Disclaimer</h4>
+      <p>Astrological calculations, charts, interpretations, forecasts, and predictions provided by
+        <strong data-app></strong> are based on traditional astrology algorithms, ephemeris data, the birth details
+        and other information supplied or authorized by you, and the calculation settings used by the Service.
+        Astrology is an interpretive belief system. The results are provided for informational, educational,
+        personal-reflection, and entertainment purposes only. They are not scientifically guaranteed predictions of
+        events, facts, personality, health, relationships, finances, or future outcomes.</p>
+      <p>We do not warrant that any chart, planetary position, interpretation, forecast, or prediction is accurate,
+        complete, current, or suitable for your particular circumstances. Results may differ due to incorrect or
+        incomplete birth details, uncertain birth times, place or time-zone information, daylight-saving rules,
+        calculation settings, data updates, or differences between astrological traditions. You are responsible for
+        checking the information you enter and using your own judgment when interpreting results.</p>
+      <p>Do not rely on the Service as a substitute for medical, mental-health, legal, financial, tax, relationship,
+        safety, or other professional advice. Do not delay seeking qualified professional assistance or make a
+        consequential decision solely because of an astrological reading or prediction. We are not responsible for
+        decisions you make or actions you take based on the Service's content.</p>
+
+      <h4>Swiss Ephemeris and Third-Party Notices</h4>
+      <p>The Service uses or may use Swiss Ephemeris software and/or related ephemeris data for astronomical
+        calculations. Swiss Ephemeris is developed and copyrighted by Astrodienst AG. The relevant software and data
+        remain subject to their respective intellectual-property rights and applicable license terms. The inclusion
+        or use of Swiss Ephemeris does not mean that Astrodienst AG sponsors, endorses, or is affiliated with Ganesha
+        or <strong data-company></strong>. All third-party names and marks belong to their respective owners.</p>
+      <p>Swiss Ephemeris is made available under licensing alternatives specified by Astrodienst AG, including the
+        GNU Affero General Public License (AGPL) and the Swiss Ephemeris Professional License. The developer is
+        responsible for determining and complying with the license that applies to the Service. Further information
+        is available from <a class="inline" href="https://www.astro.com/swisseph/" target="_blank" rel="noopener noreferrer">Astrodienst's Swiss Ephemeris licensing information</a>.
+        Nothing in these Terms grants you a license to Swiss Ephemeris or any other third-party component.</p>
+
+      <h4>Third-Party Services</h4>
+      <p>The Service may depend on Google Sign-In, Google APIs, Google Drive, app-store billing, network providers,
+        and API infrastructure. These services are provided or operated by third parties and may be subject to their
+        own terms, privacy policies, availability, and technical restrictions. We are not responsible for independent
+        third-party services to the extent permitted by law.</p>
+
+      <h3>13. Limitation of Liability</h3>
+      <p>To the maximum extent permitted by applicable law, <strong data-company></strong> will not be liable for
+        indirect, incidental, special, exemplary, punitive, or consequential damages, loss of profits, loss of data,
+        loss of goodwill, or business interruption arising from or related to your use of, or inability to use, the
+        Service. To the maximum extent permitted by law, our total liability for direct damages arising from the
+        Service will not exceed the total amount you paid to us for the Service during the six (6) months immediately
+        preceding the event giving rise to the claim. If you have not paid to use the Service, our liability will be
+        limited to the maximum extent permitted by applicable law. Nothing in these Terms excludes or limits liability
+        that cannot legally be excluded or limited, or any rights that cannot be waived under applicable consumer law.</p>
+
+      <h4>No Warranty</h4>
+      <p>The Service and all related content are provided without warranties of any kind, whether express or implied,
+        except to the extent that a warranty cannot be excluded under applicable law. We do not warrant that the
+        Service will meet your expectations, produce a particular result, or remain available without interruption.
+        You use the Service at your own discretion and risk.</p>
+
+      <h3>14. Indemnification</h3>
+      <p>To the extent permitted by applicable law, you agree to indemnify and hold harmless
+        <strong data-company></strong> and its developers from third-party claims, losses, and reasonable expenses
+        arising directly from your unlawful use of the Service, your infringement of another person's rights, or
+        your material violation of these Terms. This clause does not apply to the extent a claim results from our
+        negligence, misconduct, or breach of applicable law.</p>
+
+      <h3>15. Third-Party Availability and Data Loss</h3>
+      <p>Features that rely on Google, Google Drive, network connections, app marketplaces, or API infrastructure may
+        be unavailable, delayed, modified, or discontinued by the relevant provider. We are not responsible for
+        outages or changes controlled by third parties. You should keep copies of information that you cannot afford
+        to lose and should not treat the Service as your sole backup facility.</p>
+
+      <h3>16. Changes to Terms</h3>
+      <p>We may update these Terms from time to time to reflect changes in the Service, technology, law, or our
+        practices. We will update the effective date at the top of this page. Where required by law, we will provide
+        additional notice or seek consent. Continued use of the Service after updated Terms take effect constitutes
+        acceptance to the extent permitted by applicable law.</p>
+
+      <h3>17. Modifications to the Service</h3>
+      <p>We may add, change, suspend, or discontinue features or parts of the Service at any time. Where a change
+        materially affects paid access or a right protected by law, applicable legal requirements and marketplace
+        terms will apply.</p>
+
+      <h3>18. Trademark Disclaimer</h3>
+      <p>All trademarks, logos, product names, and service marks appearing in the Service are the property of their
+        respective owners. Their inclusion is for identification or compatibility purposes only and does not imply
+        endorsement, sponsorship, affiliation, or a grant of rights or licenses.</p>
+
+      <h3>19. Governing Law and Disputes</h3>
+      <p>These Terms are governed by the laws of India, without regard to conflict-of-law principles. Subject to
+        applicable mandatory consumer-protection laws and any non-waivable rights, courts located in Hyderabad,
+        Telangana, India shall have jurisdiction over disputes arising from or relating to these Terms or the Service.</p>
+    </section>
+
+    <!-- ===================== PRIVACY POLICY ===================== -->
+    <section id="privacy">
+      <div class="card">
+        <h1>Privacy Policy</h1>
+        <p><strong data-app></strong> respects your privacy. This Policy describes the personal information the app
+          processes, why it is processed, where it is stored, and when it is shared with service providers.</p>
+
+        <h3>1. Information We Collect or Access</h3>
+        <p>Depending on the features you use and the permissions you grant, the Service may collect or access the
+          following information:</p>
+        <ul>
+          <li><strong>Profile information:</strong> Your name and, where you use Google Sign-In, your Google account
+            email address and basic account/profile information made available through the permissions you approve.</li>
+          <li><strong>Birth information:</strong> Your date of birth, time of birth, and place of birth, which are used
+            to calculate astrological charts and generate astrology-based content.</li>
+          <li><strong>Other personal details:</strong> Gender or other profile information you choose to provide for
+            features within the app.</li>
+          <li><strong>Location information:</strong> Your current or device location if you grant location permission
+            or choose a location-based feature. You may be able to enter a location manually instead.</li>
+          <li><strong>App and preference information:</strong> Settings, preferences, and information you enter or save
+            while using the Service.</li>
+          <li><strong>Purchase information:</strong> Limited purchase or subscription information, such as product,
+            transaction reference, purchase status, or subscription entitlement, that may be made available by the
+            app marketplace or billing provider to enable paid features.</li>
+        </ul>
+
+        <h3>2. How Information Is Used</h3>
+        <p>We use the information described above only for purposes connected with operating the Service, including:</p>
+        <ul>
+          <li>Calculating charts, planetary positions, and other astrology-related results using traditional astrology
+            algorithms and ephemeris data, including Swiss Ephemeris data.</li>
+          <li>Generating and displaying personalized astrological content, interpretations, forecasts, and predictions.</li>
+          <li>Allowing you to sign in with Google and, when authorized, save or retrieve your app data through your
+            personal Google Drive.</li>
+          <li>Remembering your settings and preferences and providing app features you request.</li>
+          <li>Verifying purchases and subscription entitlements and making paid features available.</li>
+          <li>Maintaining the security, reliability, and proper operation of the Service and responding to support or
+            privacy requests.</li>
+        </ul>
+        <p>We do not sell your personal information. We do not use your birth details to create unrelated advertising
+          profiles or for advertising targeted to you.</p>
+
+        <h3>3. Where Information Is Stored and Processed</h3>
+        <p><strong>On your device:</strong> App information may be stored locally on your device so that the Service can
+          provide its features. Local storage is subject to your device settings, security, operating system, and
+          actions such as uninstalling the app or clearing its data.</p>
+        <p><strong>In your personal cloud storage:</strong> If you choose to use Google Drive and authorize the required
+          Google permissions, the relevant app data may be saved to or retrieved from your personal Google Drive.
+          Those files are stored in your Google account, not in a private cloud account owned by us. You control your
+          Google account and can manage or delete the files through Google Drive.</p>
+        <p><strong>Ganesha API server:</strong> Certain information, including birth details and location details
+          necessary for a requested calculation, is transmitted from the app to the Ganesha API server so that the
+          requested processing can be performed. The submitted personal/birth details are processed for that request
+          and are not stored as user records on the API server. They are not retained there after the processing is
+          completed. The API server is used to calculate or return the requested results, not as a permanent user-data
+          storage location.</p>
+        <p>As a result, the Service does not intend to maintain a central account database containing your birth
+          profile. Information saved locally remains on your device, and information saved to Google Drive remains in
+          your personal Google account. Google may separately process account, authentication, Drive, and technical
+          information under Google's own terms and privacy policy.</p>
+
+        <h3>4. Google Sign-In and Google Drive</h3>
+        <p>If you choose Google Sign-In or Google Drive features, the Service uses Google APIs only to provide the
+          functionality you authorize, such as authentication and saving or retrieving app data in your personal
+          Drive. Your Google password is handled by Google and is not provided to us. We access only the Google
+          account information and Drive resources made available through the permissions you approve.</p>
+        <p>Information received from Google APIs is used to provide or improve the user-facing features of Ganesha,
+          such as sign-in and personal Drive storage. It is not sold, used for unrelated advertising, or disclosed
+          except as described in this Policy or as required by law. Your use of Google services is also subject to
+          <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+          and the applicable
+          <a class="inline" href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>.</p>
+
+        <h3>5. Information Sharing and Disclosure</h3>
+        <p>We do not sell, rent, or trade your personal information. We disclose or transmit information only in the
+          following limited circumstances:</p>
+        <ul>
+          <li><strong>API processing:</strong> Birth details and other calculation inputs are transmitted to the
+            Ganesha API server only to process the requested astrology calculations. As stated above, the submitted
+            details are not stored on that API server after processing.</li>
+          <li><strong>Google services:</strong> When you choose Google Sign-In or Google Drive, relevant information
+            is exchanged with Google to authenticate you and provide the storage features you authorize.</li>
+          <li><strong>App marketplace and billing providers:</strong> If you make an in-app purchase or subscribe,
+            the relevant app marketplace or payment provider processes the payment. We may receive limited transaction
+            and subscription information needed to verify your purchase and provide the paid feature. Your payment
+            credentials are handled by the relevant provider under its policies.</li>
+          <li><strong>Legal and safety requirements:</strong> We may disclose information if we are required to do so
+            by applicable law, court order, or lawful government request, or where disclosure is reasonably necessary
+            to protect the rights, safety, and security of users or the Service.</li>
+        </ul>
+        <p>We do not authorize service providers to use your birth details for their own advertising or unrelated
+          purposes. Third-party providers may process limited technical information under their own privacy and
+          security practices.</p>
+
+        <h3>6. Data Retention and Deletion</h3>
+        <p>Information stored locally on your device remains there until you delete it, clear the app's data, or remove
+          the application, subject to your device's operating-system behavior and backups. Information stored in your
+          personal Google Drive remains in that account until you delete it or otherwise manage it through Google
+          Drive. The external API server used by Ganesha processes submitted calculation inputs for the requested operation and does
+          not retain those personal/birth details after processing is completed.</p>
+        <p>Uninstalling Ganesha does not necessarily delete files previously saved to Google Drive, nor does it delete
+          information held by Google or an app marketplace under their own policies. You should delete such files or
+          revoke app access separately through your Google account where appropriate.</p>
+
+        <h3>7. Permissions and Your Choices</h3>
+        <p>You may choose whether to provide optional profile information or grant optional device permissions, such
+          as location access. You can manage app permissions through your device settings. You may also disconnect
+          Google access through your Google Account's security or third-party access settings. Some features may not
+          work if you decline or withdraw permissions that are necessary for those features.</p>
+
+        <h3>8. Data Security</h3>
+        <p>We take reasonable steps intended to protect information processed by the Service. However, no app,
+          network transmission, device, or storage service can be guaranteed to be completely secure. You are
+          responsible for protecting your device, Google account, and sign-in credentials, and for using appropriate
+          device security settings. Please contact us promptly if you believe information associated with the Service
+          has been accessed improperly.</p>
+
+        <h3>9. Children's Privacy</h3>
+        <p>The Service is intended for users who meet the minimum age described in the Eligibility section and is not
+          directed to children. We do not knowingly seek to collect personal information from anyone below the
+          applicable minimum age. If you believe a person below that age has provided personal information to us,
+          please contact us at <a class="inline" data-email></a> so that we can review the request and take appropriate
+          steps in accordance with applicable law.</p>
+
+        <h3>10. Third-Party Services and Links</h3>
+        <p>The Service may contain or rely on services provided by Google, app marketplaces, billing providers, and
+          API or hosting infrastructure. Those providers operate under their own terms and privacy policies. We
+          encourage you to review those policies. This Privacy Policy applies to Ganesha and does not govern the
+          independent privacy practices of third-party providers.</p>
+
+        <h3>11. Changes to This Privacy Policy</h3>
+        <p>We may update this Privacy Policy when the Service, our data practices, or applicable law changes. The
+          revised version will be published with an updated effective date. Where required by law, we will notify you
+          or obtain consent before making material changes.</p>
+      </div>
+    </section>
+
+    <!-- ===================== GDPR / RIGHTS ===================== -->
+    <section id="gdpr">
+      <h2>Your Data Rights (GDPR, India DPDP and Global)</h2>
+      <p>Depending on your location and the laws applicable to you, you may have rights concerning personal
+        information, including:</p>
+      <ul>
+        <li><strong>Access:</strong> Request information about personal data processed by us and, where applicable, a copy of it.</li>
+        <li><strong>Correction:</strong> Request correction of inaccurate or incomplete personal information that we control.</li>
+        <li><strong>Deletion or erasure:</strong> Request deletion of personal information processed by us, where applicable. For files stored only on your device or personal Google Drive, you may need to delete those copies directly.</li>
+        <li><strong>Data portability:</strong> Request a copy of personal information in a structured, commonly used format where required by applicable law.</li>
+        <li><strong>Restriction and objection:</strong> Request restriction of, or object to, certain processing where applicable.</li>
+        <li><strong>Consent withdrawal:</strong> Where processing is based on your consent, withdraw that consent. This does not affect processing that took place before withdrawal.</li>
+        <li><strong>Complaints:</strong> Lodge a complaint with the relevant data protection or supervisory authority where you believe your rights have been violated.</li>
+      </ul>
+      <p>Because Ganesha is designed to store app information on your device or in your own Google Drive, we may not hold a separate server-side copy that can be provided or deleted by us. You can manage local information through your device and Drive information through your Google account. You may also contact us for help identifying the relevant app permissions or data-handling process.</p>
+      <p>To exercise a privacy right or ask a question, contact us at <a class="inline" data-email></a>. We will review and respond to valid requests within the period required by applicable law.</p>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you have questions, concerns, or requests regarding these Terms of Use or this Privacy Policy, you can
+        contact the developers of <strong data-app></strong> at:</p>
+      <p><a class="inline" data-email></a></p>
+      <p><strong data-company></strong> aims to respond to valid inquiries promptly and transparently.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    © <span data-cdate></span> <span data-company></span>. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
